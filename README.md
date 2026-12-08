@@ -915,8 +915,8 @@ The technical concepts, multi-engine comparisons, and FQDN patterns explored acr
 | **Gateway API y FQDNs** | Spanish 🇪🇸 *(Multilingual ⚙️)* | Evolution of the Kubernetes Gateway API standard (`gateway.networking.k8s.io/v1`) towards 2026, dual-plane FQDN resolution (North-South external ingress & East-West in-cluster microservices), and avoiding environment drift across EKS, AKS, GKE, and ROSA. | [▶️ Ver Vídeo (8:44)](https://www.youtube.com/watch?v=vay32AcPJ9Q) |
 | **FQDN unificado en OpenShift para north-south y east-west con Traefik y Gateway API** | Spanish 🇪🇸 *(Multilingual ⚙️)* | Solving the OpenShift CoreDNS immutability barrier with Traefik Proxy v3 and Kubernetes Gateway API without paying the sidecar memory tax. Contrasts Pattern A (DNS Operator Zone Forwarding) vs. Pattern B (Split-Horizon Route 53). | [▶️ Ver Vídeo (9:25)](https://www.youtube.com/watch?v=zUq_CYC7vM8) |
 | **OpenShift con FQDN en north-south y east-west: Traefik vs Gateway API** | Spanish 🇪🇸 *(Multilingual ⚙️)* | End-to-end architectural walkthrough on Red Hat OpenShift on AWS (ROSA): Traefik CRDs (`IngressRoute`) vs. standard Gateway API (`HTTPRoute`), AWS NLB PROXY Protocol v2, strict mTLS (TLS 1.3), and `restricted-v2` SCC compliance. | [▶️ Ver Vídeo (9:06)](https://www.youtube.com/watch?v=kIEqhHRf-Ks) |
-| **Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh** | Spanish 🇪🇸 *(Multilingual ⚙️)* | Technical audio podcast *(audio-only, no video/slides)*: Why forcing dual URLs (`INTERNAL_URL` / `EXTERNAL_URL`) is an anti-pattern, solving Unified FQDN with Traefik v3 and Gateway API, CoreDNS immutability, and engineering culture. | [🎙️ Escuchar Podcast (15:55)](https://www.youtube.com/watch?v=pUilWzKDgFQ) |
-| **Podcast: Beyond Ingress with Dual Plane FQDN** | English 🇺🇸 *(Multilingual ⚙️)* | Comprehensive 1-hour technical audio podcast *(audio-only, no video/slides)*: Deep dive into Dual Plane FQDN architecture, eliminating HAProxy reload penalties, sidecarless data plane efficiency (0 MB pod RAM), Split-Horizon DNS, and platform engineering integrity. | [🎙️ Listen to Podcast (59:29)](https://www.youtube.com/watch?v=ID0YEJzv_4E) |
+| **Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh** | Spanish 🇪🇸 *(Multilingual ⚙️)* | Technical audio podcast *(audio-only, no video/slides)*: Why forcing dual URLs (`INTERNAL_URL` / `EXTERNAL_URL`) is an anti-pattern, solving Unified FQDN with Traefik v3 and Gateway API, CoreDNS immutability, and engineering culture. | [🎙️ Escuchar Podcast (15:55)](https://www.youtube.com/watch?v=5uz9Ip04c84) |
+| **Podcast: Beyond Ingress with Dual Plane FQDN** | English 🇺🇸 *(Multilingual ⚙️)* | Comprehensive 1-hour technical audio podcast *(audio-only, no video/slides)*: Deep dive into Dual Plane FQDN architecture, eliminating HAProxy reload penalties, sidecarless data plane efficiency (0 MB pod RAM), Split-Horizon DNS, and platform engineering integrity. | [🎙️ Listen to Podcast (59:29)](https://www.youtube.com/watch?v=KUq_ycKVmOQ) |
 
 ### 10.1 Detailed Video Reference Breakdown
 
@@ -960,8 +960,8 @@ The technical concepts, multi-engine comparisons, and FQDN patterns explored acr
   - Enforcing strict mutual TLS (mTLS) with TLS 1.3 modern ciphers and SAN verification.
   - Hardening for OpenShift Security Context Constraints (`restricted-v2` SCC) and integrating AWS Network Load Balancer (NLB) with PROXY Protocol v2 to preserve true client source IPs.
 
-#### 5. [Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh](https://www.youtube.com/watch?v=pUilWzKDgFQ)
-* **URL:** [https://www.youtube.com/watch?v=pUilWzKDgFQ](https://www.youtube.com/watch?v=pUilWzKDgFQ)
+#### 5. [Podcast: FQDN Unificado y el Futuro de Ingress/Service Mesh](https://www.youtube.com/watch?v=5uz9Ip04c84)
+* **URL:** [https://www.youtube.com/watch?v=5uz9Ip04c84](https://www.youtube.com/watch?v=5uz9Ip04c84)
 * **Duration:** 15m 55s
 * **Format:** Technical Audio Podcast *(Audio-only format without video/slides)*
 * **Language & Audio Settings:** Generated in **Spanish (Español 🇪🇸)** with **Multilingual Audio Tracks** enabled (switch audio language in YouTube player Settings ⚙️ ➔ Audio track).
@@ -971,8 +971,8 @@ The technical concepts, multi-engine comparisons, and FQDN patterns explored acr
   - Overcoming the OpenShift CoreDNS immutability barrier without hairpinning or sidecar memory overhead.
   - Sidecarless data plane alternatives (Traefik vs. Istio / Envoy vs. in-kernel eBPF Cilium) and engineering leadership reflections on technical integrity vs. Jira ticket churn.
 
-#### 6. [Podcast: Beyond Ingress with Dual Plane FQDN](https://www.youtube.com/watch?v=ID0YEJzv_4E)
-* **URL:** [https://www.youtube.com/watch?v=ID0YEJzv_4E](https://www.youtube.com/watch?v=ID0YEJzv_4E)
+#### 6. [Podcast: Beyond Ingress with Dual Plane FQDN](https://www.youtube.com/watch?v=KUq_ycKVmOQ)
+* **URL:** [https://www.youtube.com/watch?v=KUq_ycKVmOQ](https://www.youtube.com/watch?v=KUq_ycKVmOQ)
 * **Duration:** 59m 29s
 * **Format:** Technical Audio Podcast *(Audio-only format without video/slides)*
 * **Language & Audio Settings:** Generated in **English (Inglés 🇺🇸)** with **Multilingual Audio Tracks** enabled (switch audio language in YouTube player Settings ⚙️ ➔ Audio track).
